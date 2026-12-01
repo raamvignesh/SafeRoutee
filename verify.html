@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ROAMIO - ID Verification</title>
+</head>
+
+<body>
+  <center>
+    <br><br>
+    <img src="logo.png" width="90">
+    <h1>ROAMIO</h1>
+    <p>Roam in · Roam out</p>
+
+    <h2>Verify your ID</h2>
+    <p>Upload a government ID so we can verify your account.</p>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+      ID type<br>
+      <select name="id_type">
+        <option>Aadhaar Card</option>
+        <option>Passport</option>
+        <option>Driving Licence</option>
+        <option>Voter ID</option>
+      </select><br><br>
+
+      Front of ID<br>
+      <input type="file" name="id_front" accept="image/*,.pdf"><br><br>
+
+      Back of ID (optional)<br>
+      <input type="file" name="id_back" accept="image/*,.pdf"><br><br>
+
+      <input type="checkbox" name="agree"> I confirm this ID is mine<br><br>
+
+      <input type="submit" value="Submit for verification">
+    </form>
+
+    <p><a href="dashboard.html">Skip for now</a></p>
+  </center>
+</body>
+</html>

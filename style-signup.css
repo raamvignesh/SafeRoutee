@@ -1,0 +1,83 @@
+
+body {
+  background-image: url("bg.png");
+  color: white;
+  font-family: Akira Expanded, sans-serif;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #d4ff3a;
+  font-family: Akira Expanded, sans-serif;
+  font-size: 40px;
+  margin: 10px 0 0;
+}
+
+p {
+  color: #aaaaaa;
+}
+
+form {
+  background: #0047ab;
+  font-family: Clash Grotesk, sans-serif;
+
+  max-width: 340px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: left;
+}
+
+h2 {
+  margin-top: 0;
+  color: white;
+  font-family: Akira Expanded, sans-serif;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="full name"],
+input[type="phone"],
+input[type="home city"] {
+  width: 93%;
+  padding: 10px;
+  margin: 5px 0 10px;
+  background: black;
+
+  color: white;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="Full Name"]:focus,
+input[type="Phone"]:focus,
+input[type="Home city"]:focus {
+
+  border-color: #d4ff3a;
+  outline: none;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background: #d4ff3a;
+  font-family: Colus, Serif;
+  font-size: 16spx;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: black;
+  color: #d4ff3a;
+}
+
+a {
+  color: #d4ff3a;
+}

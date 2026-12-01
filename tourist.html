@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ROAMIO - Tourist</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style-app.css">
+</head>
+
+<body>
+  <center>
+    <br>
+    <img src="logo.png" width="70">
+    <h1>ROAMIO</h1>
+    <p>Roam in · Roam out</p>
+
+    <a href="role.html">Change role</a> |
+    <a href="index.html">Logout</a>
+
+    <h2 id="welcome">Hi, Tourist!</h2>
+
+    <!-- THE MAP -->
+    <h2>Click a place on the map</h2>
+    <p>
+      <span class="safe">● Safe</span> &nbsp;
+      <span class="moderate">● Moderate</span> &nbsp;
+      <span class="risky">● Risky</span>
+    </p>
+    <div id="map"></div>
+
+    <!-- BOX 1 : the safety score of the chosen place -->
+    <div class="box" id="scoreBox">
+      <h2>Safety score</h2>
+
+      <p>Chosen place: <b id="selectedName">none yet</b></p>
+
+      When will you be there?<br>
+      <select id="checkTime" onchange="showScore()">
+        <option value="day">Day time</option>
+        <option value="night">Night time</option>
+      </select>
+
+      <!-- result (hidden until a place is clicked) -->
+      <div class="result" id="result">
+        <h3 id="tName"></h3>
+        <p>Safety score: <span id="tScore"></span> / 100</p>
+        <p>Category: <span id="tCategory"></span></p>
+
+        <table border="1" cellpadding="8" cellspacing="0">
+          <tr><td>Local Ratings</td><td id="tLocal"></td></tr>
+          <tr><td>Police Data</td><td id="tPolice"></td></tr>
+          <tr><td>Surveillance Cameras</td><td id="tCamera"></td></tr>
+        </table>
+
+        <p id="tNote"></p>
+
+        <p>Latest update from locals:<br><span id="tUpdate"></span></p>
+        <p>Tourist rating: <span id="tStars"></span></p>
+
+        <p>Nearest police station: <span id="tPoliceKm"></span> km<br>
+        Nearest hospital: <span id="tHospitalKm"></span> km</p>
+
+        <p>Emergency? Call <b>112</b> right away.</p>
+        <p class="small">Scores are sample demo data for now. Safety scores can be wrong or incomplete, so always use your own judgement.</p>
+      </div>
+    </div>
+
+    <!-- BOX 2 : review after the trip -->
+    <div class="box">
+      <h2>Review your trip</h2>
+      <p>Been there? Click the place on the map, then tell others how it went.</p>
+
+      <p>Place: <b id="reviewPlace">none yet</b></p>
+
+      How was it?<br>
+      <select id="reviewStars">
+        <option value="5">5 - Excellent</option>
+        <option value="4">4 - Good</option>
+        <option value="3">3 - Okay</option>
+        <option value="2">2 - Bad</option>
+        <option value="1">1 - Very bad</option>
+      </select><br>
+
+      Your review<br>
+      <textarea id="reviewText" rows="3"></textarea><br>
+
+      <input type="button" value="Submit review" onclick="submitReview()">
+      <p id="reviewMessage"></p>
+    </div>
+
+    <!-- BOX 3 : latest reviews -->
+    <div class="box">
+      <h2>Recent reviews</h2>
+      <div id="reviewList"></div>
+    </div>
+
+    <br>
+    <p>&copy; ROAMIO</p>
+  </center>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="data.js"></script>
+  <script src="map.js"></script>
+  <script src="tourist.js"></script>
+</body>
+</html>

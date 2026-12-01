@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ROAMIO - Local</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style-app.css">
+</head>
+
+<body>
+  <center>
+    <br>
+    <img src="logo.png" width="70">
+    <h1>ROAMIO</h1>
+    <p>Roam in · Roam out</p>
+
+    <a href="role.html">Change role</a> |
+    <a href="verify.html">Verify ID</a> |
+    <a href="index.html">Logout</a>
+
+    <h2 id="welcome">Hi, Local!</h2>
+
+    <!-- THE MAP -->
+    <h2>Click your place on the map</h2>
+    <p>
+      <span class="safe">● Safe</span> &nbsp;
+      <span class="moderate">● Moderate</span> &nbsp;
+      <span class="risky">● Risky</span>
+    </p>
+    <div id="map"></div>
+
+    <!-- everything below is hidden until a place is clicked -->
+    <div id="localDetails">
+
+      <!-- BOX 1 : my area -->
+      <div class="box" id="areaBox">
+        <h2>My area</h2>
+        <p><b id="lName"></b></p>
+        <p>Safety score: <span id="lScore"></span> / 100</p>
+        <p>Category: <span id="lCategory"></span></p>
+        <p>Latest update:<br><span id="lUpdate"></span></p>
+      </div>
+
+      <!-- BOX 2 : give a score and update the place -->
+      <div class="box">
+        <h2>Rate and update</h2>
+        <p>You know this place best. Help tourists stay safe.</p>
+
+        How safe is it right now?<br>
+        <select id="myRating">
+          <option value="90">Very safe</option>
+          <option value="75">Safe</option>
+          <option value="55">Okay</option>
+          <option value="35">Unsafe</option>
+          <option value="15">Very unsafe</option>
+        </select><br>
+
+        Update about the place (optional)<br>
+        <textarea id="myUpdate" rows="3"></textarea><br>
+
+        <input type="button" value="Submit" onclick="submitLocal()">
+        <p id="lMessage"></p>
+        <p class="small">Verified locals can earn rewards. <a href="verify.html">Verify your ID</a></p>
+      </div>
+
+      <!-- BOX 3 : what tourists say about this place -->
+      <div class="box">
+        <h2>Tourist reviews</h2>
+        <div id="reviewList"></div>
+      </div>
+
+    </div>
+
+    <br>
+    <p>&copy; ROAMIO</p>
+  </center>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="data.js"></script>
+  <script src="map.js"></script>
+  <script src="local.js"></script>
+</body>
+</html>

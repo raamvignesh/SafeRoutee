@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ROAMIO - Create account</title>
+  <link rel="stylesheet" href="style-signup.css">
+
+</head>
+
+<body>
+  <center>
+    <br><br>
+    <img src="logo.png" width="90">
+    <h1>ROAMIO</h1>
+    <p>Roam in · Roam out</p>
+
+    <h2>Create account</h2>
+
+    <!-- action = the page to open when the form is submitted.
+         onsubmit = save the name first, then the browser opens role.html.
+         The inputs have no name for now, so nothing is added to the web address.
+         (we will add names when we make a real signup with a database) -->
+    <form action="role.html" onsubmit="saveName()">
+      Full name<br>
+      <input type="full name" id="fullName" required><br><br>
+
+      Email<br>
+      <input type="email" required><br><br>
+
+      Phone<br>
+      <input type="phone" required><br><br>
+
+      Home city<br>
+      <input type="home city" required><br><br>
+
+      Password<br>
+      <input type="password" required><br><br>
+
+      <input type="submit" value="Create account">
+    </form>
+
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </center>
+
+  <script>
+    // remember the name, so the next pages can say "Hi, name!"
+    function saveName() {
+      try {
+        localStorage.setItem("name", document.getElementById("fullName").value);
+        localStorage.removeItem("role");
+      } catch (error) {
+        // if the browser does not allow saving, we just carry on
+      }
+    }
+  </script>
+</body>
+</html>

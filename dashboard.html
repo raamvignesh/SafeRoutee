@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ROAMIO</title>
+  <link rel="stylesheet" href="style-app.css">
+</head>
+
+<body>
+  <center>
+    <br><br>
+    <img src="logo.png" width="70">
+    <h1>ROAMIO</h1>
+    <p>Loading...</p>
+  </center>
+
+  <script>
+    // this page only sends the user to the right place
+    var role = localStorage.getItem("role");
+
+    if (role == "tourist") {
+      window.location.href = "tourist.html";
+    } else if (role == "local") {
+      window.location.href = "local.html";
+    } else {
+      window.location.href = "role.html";
+    }
+  </script>
+</body>
+</html>

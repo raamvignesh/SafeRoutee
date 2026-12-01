@@ -1,0 +1,195 @@
+body {
+  background: black;
+  color: white;
+  font-family: Akira Expanded, sans-serif;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* the first page uses the background picture */
+body.home {
+  background-image: url("bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+h1 {
+  color: #d4ff3a;
+  font-family: Akira Expanded, sans-serif;
+  font-size: 40px;
+  margin: 10px 0 0;
+}
+
+h2 {
+  color: white;
+  font-family: Akira Expanded, sans-serif;
+}
+
+p {
+  color: #aaaaaa;
+}
+
+a {
+  color: #d4ff3a;
+}
+
+/* big lime buttons (links on the first page) */
+a.button {
+  display: inline-block;
+  padding: 14px 24px;
+  margin: 10px;
+  background: #d4ff3a;
+  font-family: Colus, Serif;
+  font-size: 16px;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid #d4ff3a;
+  border-radius: 8px;
+}
+
+a.button:hover {
+  background: black;
+  color: #d4ff3a;
+}
+
+/* the blue boxes */
+.box {
+  background: #0047ab;
+  font-family: Clash Grotesk, sans-serif;
+  max-width: 340px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.box h2 {
+  margin-top: 0;
+}
+
+.box p {
+  color: white;
+}
+
+/* the two cards on the role page */
+.card {
+  background: #0047ab;
+  font-family: Clash Grotesk, sans-serif;
+  width: 220px;
+  vertical-align: top;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.card p {
+  color: white;
+}
+
+select,
+textarea {
+  width: 93%;
+  padding: 10px;
+  margin: 5px 0 10px;
+  background: black;
+  color: white;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+select:focus,
+textarea:focus {
+  border-color: #d4ff3a;
+  outline: none;
+}
+
+/* buttons inside boxes and cards */
+input[type="button"] {
+  width: 100%;
+  padding: 12px;
+  background: #d4ff3a;
+  font-family: Colus, Serif;
+  font-size: 16px;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+input[type="button"]:hover {
+  background: black;
+  color: #d4ff3a;
+}
+
+/* black result area inside a box (hidden at first) */
+.result {
+  display: none;
+  background: black;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.result table {
+  width: 100%;
+  border-color: #0047ab;
+}
+
+.bigscore {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* score colours */
+.safe {
+  color: #d4ff3a;
+}
+
+.moderate {
+  color: orange;
+}
+
+.risky {
+  color: red;
+}
+
+/* one review */
+.review {
+  border-bottom: 1px solid black;
+  padding: 8px 0;
+}
+
+.review p {
+  margin: 4px 0;
+}
+
+p.small {
+  font-size: 12px;
+  color: #aaaaaa;
+}
+
+/* ===== THE MAP ===== */
+#map {
+  height: 480px;
+  max-width: 700px;
+  margin: 15px auto;
+  border: 3px solid #0047ab;
+  border-radius: 15px;
+}
+
+.leaflet-container {
+  background: #111111;
+  font-family: Clash Grotesk, sans-serif;
+}
+
+/* our lime link colour is hard to read on the map, so change it there */
+.leaflet-container a {
+  color: #0047ab;
+}
+
+/* the boxes under the map on the local page (hidden at first) */
+#localDetails {
+  display: none;
+}

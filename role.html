@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ROAMIO - Choose your role</title>
+  <link rel="stylesheet" href="style-app.css">
+</head>
+
+<body>
+  <center>
+    <br>
+    <img src="logo.png" width="70">
+    <h1>ROAMIO</h1>
+    <p>Roam in · Roam out</p>
+
+    <h2 id="welcome">Welcome!</h2>
+    <p>Who are you? Choose one.</p>
+
+    <table cellpadding="15" cellspacing="15">
+      <tr>
+        <td class="card">
+          <h3>Tourist</h3>
+          <p>Check safety scores of places and review your trip.</p>
+          <input type="button" value="I am a Tourist" onclick="chooseRole('tourist')">
+        </td>
+        <td class="card">
+          <h3>Local</h3>
+          <p>Rate your area, post updates and help tourists.</p>
+          <input type="button" value="I am a Local" onclick="chooseRole('local')">
+        </td>
+      </tr>
+    </table>
+  </center>
+
+  <script src="data.js"></script>
+  <script>
+    showWelcome();
+
+    // save the role in the browser, then open the right page
+    function chooseRole(role) {
+      localStorage.setItem("role", role);
+
+      if (role == "tourist") {
+        window.location.href = "tourist.html";
+      } else {
+        window.location.href = "local.html";
+      }
+    }
+  </script>
+</body>
+</html>
